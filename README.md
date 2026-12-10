@@ -9,23 +9,6 @@
 
 <br/>
 
-<!-- Interactive Glowing Mirror Badges -->
-<div align="center">
-  <a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Cloudflare Pages" />
-  </a>
-  <a href="https://dantezxvu.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Vercel" />
-  </a>
-  <a href="https://dantezxvu.surge.sh/" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Surge" />
-  </a>
-  <a href="https://dantezxvu.web.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Firebase" />
-  </a>
-</div>
-
----
 
 ## 🌐 Official Mirrors & Direct Access
 
