@@ -1,7 +1,11 @@
-<!-- Animated Wave Header -->
+<!-- Website Screenshot Banner -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <a href="https://pages.dev">
+    <img src="./banner.png" alt="Dantezxvu — All-in-One Free Resource Hub" width="100%" />
+  </a>
 </div>
+
+<br/>
 
 <!-- Animated Typing Subtitles -->
 <div align="center">
@@ -15,23 +19,20 @@
 <!-- Interactive Glowing Badges -->
 <div align="center">
   <a href="https://pages.dev">
-    <img src="https://shields.io⚡_Cloudflare_Pages-Primary_Live-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
+    <img src="https://shields.io" alt="Cloudflare Pages" />
   </a>
   <a href="https://vercel.app">
-    <img src="https://shields.io▲_Vercel-Mirror_01-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+    <img src="https://shields.io" alt="Vercel" />
   </a>
   <a href="https://surge.sh">
-    <img src="https://shields.io🌊_Surge-Mirror_02-00D1B2?style=for-the-badge&logo=surge&logoColor=white" alt="Surge" />
+    <img src="https://shields.io" alt="Surge" />
   </a>
   <a href="https://web.app">
-    <img src="https://shields.io🔥_Firebase-Mirror_03-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+    <img src="https://shields.io" alt="Firebase" />
   </a>
 </div>
 
-<br/>
-
-<!-- Animated Rainbow Divider -->
-<img src="https://githubusercontent.com" width="100%">
+---
 
 ## 🌐 Official Mirrors & Direct Access
 
@@ -39,15 +40,12 @@
 
 | Priority | Hosting Platform | Direct Link | Status |
 | :---: | :--- | :--- | :---: |
-| **1** | **Cloudflare Pages** *(Fastest)* | [**https://pages.dev**](https://pages.dev) | 🟢 Online |
-| **2** | **Vercel** *(Global Edge)* | [**https://vercel.app**](https://vercel.app) | 🟢 Online |
-| **3** | **Surge** *(Lightweight CDN)* | [**https://surge.sh**](https://surge.sh) | 🟢 Online |
-| **4** | **Firebase** *(Google Cloud)* | [**https://web.app**](https://web.app) | 🟢 Online |
+| **1** | **Cloudflare Pages** *(Fastest)* | [**dantezxvu.pages.dev**](https://pages.dev) | 🟢 Online |
+| **2** | **Vercel** *(Global Edge)* | [**dantezxvu.vercel.app**](https://vercel.app) | 🟢 Online |
+| **3** | **Surge** *(Lightweight CDN)* | [**dantezxvu.surge.sh**](https://surge.sh) | 🟢 Online |
+| **4** | **Firebase** *(Google Cloud)* | [**dantezxvu.web.app**](https://web.app) | 🟢 Online |
 
-<br/>
-
-<!-- Animated Rainbow Divider -->
-<img src="https://githubusercontent.com" width="100%">
+---
 
 ## ✨ Core Features & Visual Effects
 
@@ -58,10 +56,7 @@
 📱 PWA READY          ➜  Install directly to your desktop or phone like a native app.
 ```
 
-<br/>
-
-<!-- Animated Rainbow Divider -->
-<img src="https://githubusercontent.com" width="100%">
+---
 
 ## 📑 Explore All 13 Categories
 
@@ -142,9 +137,9 @@
   </tbody>
 </table>
 
-<br/>
+---
 
-<!-- Animated Footer Wave -->
+<!-- Animated Wave Footer -->
 <div align="center">
   <img src="https://vercel.app" width="100%" />
 </div>
