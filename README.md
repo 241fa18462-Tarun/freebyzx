@@ -7,13 +7,6 @@
 
 <br/>
 
-<!-- Animated Typing Subtitles -->
-<div align="center">
-  <a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-</div>
-
 <br/>
 
 <!-- Interactive Glowing Mirror Badges -->
