@@ -147,7 +147,7 @@
 
 <div align="center">
 
-### ❤️ Show Your Support!
+###  Show Your Support!
 
 If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
 
