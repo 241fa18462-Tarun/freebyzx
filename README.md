@@ -105,8 +105,23 @@
 </table>
 
 ---
+---
 
-<!-- Animated Wave Footer -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+
+### ❤️ Show Your Support!
+
+If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
+
+<p>
+  <a href="https://github.com">
+    <img src="https://shields.io⭐_Give_a_Star-freebyzx-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo" />
+  </a>
+  <a href="https://github.com/241fa18462-Tarun">
+    <img src="https://shields.io❤️_Follow_&_Support-241fa18462--Tarun-FF1E56?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
+</p>
+
+<p>Made with ❤️ by <a href="https://github.com/241fa18462-Tarun"><strong>241fa18462-Tarun</strong></a> 🚀</p>
+
 </div>
