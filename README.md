@@ -151,10 +151,7 @@
 
 If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
 
-<p>
-  <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io⭐_Give_a_Star-freebyzx-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo" />
-  </a>
+
   <a href="https://github.com" target="_blank" rel="noopener noreferrer">
     <img src="https://shields.io❤️_Follow_&_Support-241fa18462--Tarun-FF1E56?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
