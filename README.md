@@ -152,11 +152,6 @@
 If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
 
 
-  <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io❤️_Follow_&_Support-241fa18462--Tarun-FF1E56?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-  </a>
-</p>
-
 <p>Made with ❤️ by <a href="https://github.com" target="_blank" rel="noopener noreferrer"><strong>241fa18462-Tarun</strong></a> 🚀</p>
 
 </div>
