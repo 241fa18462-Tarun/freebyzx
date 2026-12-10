@@ -1,38 +1,5 @@
-<!-- Website Screenshot Banner -->
-<div align="center">
-  <a href="https://pages.dev">
-    <img src="./banner.png" alt="Dantezxvu — All-in-One Free Resource Hub" width="100%" />
-  </a>
-</div>
+<img width="1305" height="423" alt="Screenshot 2026-12-10 150510" src="https://github.com/user-attachments/assets/e11cbade-0c35-4dcc-b759-41bd42049723" />
 
-<br/>
-
-<!-- Animated Typing Subtitles -->
-<div align="center">
-  <a href="https://pages.dev">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Interactive Glowing Badges -->
-<div align="center">
-  <a href="https://pages.dev">
-    <img src="https://shields.io" alt="Cloudflare Pages" />
-  </a>
-  <a href="https://vercel.app">
-    <img src="https://shields.io" alt="Vercel" />
-  </a>
-  <a href="https://surge.sh">
-    <img src="https://shields.io" alt="Surge" />
-  </a>
-  <a href="https://web.app">
-    <img src="https://shields.io" alt="Firebase" />
-  </a>
-</div>
-
----
 
 ## 🌐 Official Mirrors & Direct Access
 
