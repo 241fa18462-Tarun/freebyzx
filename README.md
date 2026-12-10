@@ -113,7 +113,7 @@
 
 If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
 
-<p>
+⭐<p>
   <a href="https://github.com">
     <img src="https://shields.io" alt="Star this repo" />
   </a>
