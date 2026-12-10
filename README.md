@@ -1,16 +1,79 @@
-<img width="1305" height="423" alt="Screenshot 2026-12-10 150510" src="https://github.com/user-attachments/assets/e11cbade-0c35-4dcc-b759-41bd42049723" />
+<!-- Website Screenshot Banner -->
+<div align="center">
+  <a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img width="1305" height="423" alt="Screenshot 2026-12-10 150510" src="https://github.com/user-attachments/assets/e11cbade-0c35-4dcc-b759-41bd42049723" />
+  </a>
+</div>
 
+<br/>
+
+<!-- Animated Typing Subtitles -->
+<div align="center">
+  <a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Interactive Glowing Mirror Badges -->
+<div align="center">
+  <a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io" alt="Cloudflare Pages" />
+  </a>
+  <a href="https://dantezxvu.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io" alt="Vercel" />
+  </a>
+  <a href="https://dantezxvu.surge.sh/" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io" alt="Surge" />
+  </a>
+  <a href="https://dantezxvu.web.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io" alt="Firebase" />
+  </a>
+</div>
+
+---
 
 ## 🌐 Official Mirrors & Direct Access
 
-> **💡 Pro Tip:** Bookmark all four links! They run on completely independent cloud networks for **99.99% uptime**.
+> **💡 Pro Tip:** Bookmark all four links! They run on completely independent cloud networks for **99.99% uptime**. *(Tip: `Ctrl + Click` or middle-click any link to open in a new browser tab).*
 
-| Priority | Hosting Platform | Direct Link | Status |
-| :---: | :--- | :--- | :---: |
-| **1** | **Cloudflare Pages** *(Fastest)* | [**dantezxvu.pages.dev**](https://pages.dev) | 🟢 Online |
-| **2** | **Vercel** *(Global Edge)* | [**dantezxvu.vercel.app**](https://vercel.app) | 🟢 Online |
-| **3** | **Surge** *(Lightweight CDN)* | [**dantezxvu.surge.sh**](https://surge.sh) | 🟢 Online |
-| **4** | **Firebase** *(Google Cloud)* | [**dantezxvu.web.app**](https://web.app) | 🟢 Online |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Priority</th>
+      <th align="left">Hosting Platform</th>
+      <th align="left">Direct Link</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>1</strong></td>
+      <td><strong>Cloudflare Pages</strong> <em>(Fastest)</em></td>
+      <td><a href="https://dantezxvu.pages.dev/" target="_blank" rel="noopener noreferrer"><strong>dantezxvu.pages.dev</strong></a></td>
+      <td align="center">🟢 Online</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>2</strong></td>
+      <td><strong>Vercel</strong> <em>(Global Edge)</em></td>
+      <td><a href="https://dantezxvu.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>dantezxvu.vercel.app</strong></a></td>
+      <td align="center">🟢 Online</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>3</strong></td>
+      <td><strong>Surge</strong> <em>(Lightweight CDN)</em></td>
+      <td><a href="https://dantezxvu.surge.sh/" target="_blank" rel="noopener noreferrer"><strong>dantezxvu.surge.sh</strong></a></td>
+      <td align="center">🟢 Online</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>4</strong></td>
+      <td><strong>Firebase</strong> <em>(Google Cloud)</em></td>
+      <td><a href="https://dantezxvu.web.app/" target="_blank" rel="noopener noreferrer"><strong>dantezxvu.web.app</strong></a></td>
+      <td align="center">🟢 Online</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -105,7 +168,6 @@
 </table>
 
 ---
----
 
 <div align="center">
 
@@ -114,15 +176,14 @@
 If you find **Dantezxvu** helpful, please consider giving this repository a **⭐ Star** and following my GitHub for more awesome projects! ☺️✨
 
 <p>
-  <a href="https://github.com">
-    ⭐<img src="https://shields.io" alt="Star this repo" />
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io⭐_Give_a_Star-freebyzx-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo" />
   </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Follow on GitHub" />
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://shields.io❤️_Follow_&_Support-241fa18462--Tarun-FF1E56?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p>
 
-<p>Made with ❤️ by <a href="https://github.com"><strong>241fa18462-Tarun</strong></a> 🚀</p>
+<p>Made with ❤️ by <a href="https://github.com" target="_blank" rel="noopener noreferrer"><strong>241fa18462-Tarun</strong></a> 🚀</p>
 
 </div>
-
